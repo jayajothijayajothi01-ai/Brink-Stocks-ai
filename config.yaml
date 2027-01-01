@@ -1,0 +1,25 @@
+config.yaml
+project:
+  name: BRINK STOCKS AI
+  version: 1.0.0
+
+market:
+  scope: global
+  stocks: true
+  forex: true
+  crypto: true
+
+trading:
+  mode: paper
+  automated_execution: false
+
+ai_agents:
+  market_analyst: true
+  technical_analyst: true
+  fundamental_analyst: true
+  risk_manager: true
+
+risk:
+  max_risk_per_trade: 0.01
+  max_daily_loss: 0.02
+  approval_required: true
